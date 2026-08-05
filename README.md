@@ -1,53 +1,18 @@
-Privacy-Preserving Kitchen Activity Recognition Using Multimodal Environmental and Acoustic Sensing
-Overview
+# Privacy-Preserving Kitchen Activity Recognition
 
-This project presents a privacy-preserving kitchen activity recognition system that identifies common cooking activities using multimodal environmental and acoustic sensor data. Instead of relying on cameras, the system utilizes data collected from IoT sensors, making it suitable for smart kitchen and smart home environments while preserving user privacy.
+## **Overview**
 
-Features
-Privacy-preserving activity recognition without cameras
-Multimodal sensor-based approach
-Real-time kitchen activity monitoring
-Data preprocessing and feature engineering pipeline
-Activity classification and performance evaluation
-Scalable design for edge and smart home applications
-Technologies Used
-Python
-Jupyter Notebook
-NumPy
-Pandas
-Scikit-learn
-TensorFlow
-Matplotlib
-Raspberry Pi
-Arduino
-Dataset
+This project focuses on **privacy-preserving** kitchen activity recognition using multimodal sensor data.
 
-The dataset consists of synchronized environmental and acoustic sensor readings collected during different kitchen activities. Data preprocessing includes cleaning, normalization, and preparation for activity recognition.
+## **Features**
 
-Example sensor data includes:
+- Camera-free monitoring
+- Real-time activity recognition
+- IoT sensor integration
 
-CO₂
-TVOC
-PM1.0
-PM2.5
-PM10
-Temperature
-Humidity
-Sound Level
-Activities Recognized
-No Cooking
-Boiling
-Frying
-Frying & Boiling
+## **Tech Stack**
 
-Applications
-Smart Kitchens
-Smart Homes
-Ambient Assisted Living
-Energy-Efficient Home Automation
-Privacy-Preserving Activity Monitoring
-Future Work
-Support additional cooking activities
-Optimize deployment on edge devices
-Improve robustness under varying environmental conditions
-Integrate with smart home automation systems
+- **Python**
+- **TensorFlow**
+- **NumPy**
+- **Pandas**
